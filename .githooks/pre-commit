@@ -1,0 +1,7 @@
+#!/bin/sh
+# Delegates to scripts/validate.ps1.
+# See docs/checkpoints/checkpoint-01a-local-cicd-and-versioning.md.
+
+repo_root=$(git rev-parse --show-toplevel)
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$repo_root/scripts/validate.ps1"
+exit $?
