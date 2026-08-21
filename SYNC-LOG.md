@@ -13,3 +13,7 @@ in the Project.
 Baseline checkpoint-01 MVP content (triage categories, voices, follow-up
 logic, calendar candidate logic, hard rules) — already live in the Project
 via GitHub Sync prior to this checkpoint's versioning tooling being added.
+
+## v1.0.0 - 2026-08-20
+Synced live via GitHub connector Sync button.
+
